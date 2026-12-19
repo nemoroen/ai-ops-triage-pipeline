@@ -1,0 +1,8 @@
+{
+  "externalId": "lead-sample-006",
+  "channel": "webhook",
+  "sender": "hubspot-inbound-webhook",
+  "subject": "Enterprise Demo Request — 120 seats",
+  "body": "{\"event\":\"inbound_signup\",\"company\":\"Prague FinTech Group\",\"seats\":120,\"budget\":2400,\"currency\":\"EUR\",\"notes\":\"Looking for enterprise plan and automated billing onboarding.\"}",
+  "receivedAt": "2026-12-19T10:05:00.000Z"
+}

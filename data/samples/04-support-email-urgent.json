@@ -1,0 +1,8 @@
+{
+  "externalId": "sup-sample-004",
+  "channel": "email",
+  "sender": "ops.lead@nordiclogistics.ee",
+  "subject": "URGENT: Production API returning 500 error on checkout",
+  "body": "Hi team, our production checkout webhook has been returning 500 error for the last 12 minutes. Please escalate ASAP. Contact me at +372 5551-2345 or ops.lead@nordiclogistics.ee. Debug token accidentally pasted: sk-live_9876543210abcdef123456.",
+  "receivedAt": "2026-12-19T09:42:00.000Z"
+}

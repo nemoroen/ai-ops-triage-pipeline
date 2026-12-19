@@ -1,0 +1,18 @@
+services:
+  triage-api:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      LEDGER_PATH: "/app/runtime-data/ledger.json"
+      # Optional: set OPENAI_API_KEY to enable live LLM extraction instead of local heuristic mode
+      # OPENAI_API_KEY: "${OPENAI_API_KEY}"
+      # OPENAI_MODEL: "gpt-4o-mini"
+      # WEBHOOK_TARGET_URL: "https://example.internal/webhook"
+    volumes:
+      - triage_data:/app/runtime-data
+    restart: unless-stopped
+
+volumes:
+  triage_data:

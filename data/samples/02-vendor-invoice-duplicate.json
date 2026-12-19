@@ -1,0 +1,8 @@
+{
+  "externalId": "inv-sample-002-resend",
+  "channel": "invoice",
+  "sender": "ar-followup@cloudscale.de",
+  "subject": "Reminder: Invoice INV-2026-0412",
+  "body": "Vendor: CloudScale GmbH\nKindly remit payment for Invoice INV-2026-0412 totaling EUR 1,450.00 due 2027-01-15. Thank you!",
+  "receivedAt": "2026-12-19T09:20:00.000Z"
+}

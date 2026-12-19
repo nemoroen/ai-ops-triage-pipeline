@@ -1,0 +1,8 @@
+{
+  "externalId": "inv-sample-001",
+  "channel": "invoice",
+  "sender": "billing@cloudscale.de",
+  "subject": "Invoice INV-2026-0412 — Cloud Infrastructure Hosting",
+  "body": "Vendor: CloudScale GmbH\nInvoice: INV-2026-0412\nAmount: EUR 1,450.00\nDue Date: 2027-01-15\nIBAN: DE89370400440532013000\nMonthly managed Kubernetes cluster and backup storage.",
+  "receivedAt": "2026-12-19T09:15:00.000Z"
+}

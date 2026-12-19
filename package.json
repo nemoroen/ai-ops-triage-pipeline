@@ -1,0 +1,41 @@
+{
+  "name": "ai-ops-triage-pipeline",
+  "version": "1.0.0",
+  "description": "Production-grade TypeScript AI Business-Operations Triage & Automation Engine with strict Zod schemas, prompt-injection guardrails, retry/DLQ dispatch, human-in-the-loop approvals, and automated evals.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "demo": "tsx src/cli.ts demo",
+    "eval": "tsx src/eval/run-eval.ts",
+    "start": "tsx src/server.ts"
+  },
+  "keywords": [
+    "ai-automation",
+    "workflow-engine",
+    "typescript",
+    "zod",
+    "llm-evals",
+    "human-in-the-loop",
+    "prompt-injection",
+    "idempotency"
+  ],
+  "author": "Devid Derda <derdadevid@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}

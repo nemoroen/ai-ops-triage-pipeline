@@ -1,0 +1,8 @@
+{
+  "externalId": "inv-sample-003",
+  "channel": "invoice",
+  "sender": "finance@emiratestech.ae",
+  "subject": "Invoice INV-2026-0891 — Annual Enterprise Data Platform",
+  "body": "Vendor: Emirates Tech Solutions\nInvoice: INV-2026-0891\nAmount: 28,000 AED\nDue Date: 2027-01-20\nAnnual enterprise license renewal for Dubai regional hub.",
+  "receivedAt": "2026-12-19T09:30:00.000Z"
+}
